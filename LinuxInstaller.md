@@ -9,3 +9,4 @@ Create .deb installer for Ubuntu
   file paths to fit your system.
 * Open the program Debrate.
 * Open linux/build_qaul.deb_installer_with_Debrate.dbp in Debrate.
+* Build the .deb file with Debrate.
