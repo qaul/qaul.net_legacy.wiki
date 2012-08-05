@@ -9,3 +9,11 @@ Create Installer
 
 * Build android client
 * Your Installable is the File bin/qaul.apk
+
+Special Tasks
+--------------
+JNI (Java native interface) is used to communicate between the android java code and the "native" C code of the libqaul. If you add a function to libqaul that you want to access from java you need to define it in the file jni/net_qaul_qaul_NativeQaul.c
+The corresponding jni/net_qaul_qaul_NativeQaul.h needs to be created like that:
+    
+    # navigate to jni directory and invoke the command
+    javah -classpath ../bin/classes net.qaul.qaul.NativeQaul
