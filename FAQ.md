@@ -10,7 +10,7 @@ in the 2.4 Ghz band.)
 
 Usually two mobile devices connect well between 40m - 100m ...
 
-(http://qaul.net/img/reichweite.gif)
+![](http://qaul.net/img/reichweite.gif)
 
 
 ### Which coverage you think can a qaul network have?
