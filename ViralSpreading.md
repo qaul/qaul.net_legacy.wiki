@@ -1,7 +1,7 @@
 Viral Spreading
 ===============
 
-![](http://qaul.net/img/nachbar-und-meshnetz.gif)
+![](http://www.qaul.net/img/qaul-net.png)
 
 qaul.net can be passed on from user to user. Every qaul.net device that contains a 
 qaul.net installer for every platform, seeds the installers via a captive portal over 
