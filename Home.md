@@ -8,7 +8,12 @@ http://www.qaul.net
 Documentation
 --------------
 
+* [Frequently Asked Questions FAQ] (wiki/FAQ)
+* [Roadmap and Tasks] (wiki/RoadmapTasks)
+
 * [Software Architecture] (wiki/SoftwareArchitecture)
+* [Viral Spreading] (wiki/ViralSpreading)
+* [GUI Development] (wiki/GuiDevelopment)
 
 
 System Specific Instructions
@@ -28,3 +33,4 @@ qaul.net works on following operating systems (new ports are very welcome)
 * [ OSX ]     (/WachterJud/qaul.net/blob/master/osx/README.md)
 * [ Linux ]   (/WachterJud/qaul.net/blob/master/linux/README.md)
 * [ Android ] (/WachterJud/qaul.net/blob/master/android/README.md)
+* [ iOS ] (/WachterJud/qaul.net/blob/master/ios/README.md)
