@@ -10,7 +10,6 @@ Documentation
 
 * [Frequently Asked Questions FAQ] (wiki/FAQ)
 * [Roadmap and Tasks] (wiki/RoadmapTasks)
-
 * [Software Architecture] (wiki/SoftwareArchitecture)
 * [Viral Spreading] (wiki/ViralSpreading)
 * [GUI Development] (wiki/GuiDevelopment)
