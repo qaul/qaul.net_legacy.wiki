@@ -8,7 +8,7 @@ Create Installer
 ----------------
 
 * Build android client
-* Your Installable is the File bin/qaul.apk
+* The installer is the file bin/qaul.apk
 
 Special Tasks
 --------------
@@ -16,6 +16,8 @@ JNI (Java native interface) is used to communicate between the android java code
 The corresponding jni/net_qaul_qaul_NativeQaul.h file needs to be created from the command line:
     
     # navigate to jni directory and invoke the command
+    cd android/jni
     javah -classpath ../bin/classes net.qaul.qaul.NativeQaul
+    cd ../..
 
 After that you can implement the wrapper in the file jni/net_qaul_qaul_NativeQaul.c
