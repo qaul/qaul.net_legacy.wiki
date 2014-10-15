@@ -5,8 +5,13 @@ Software Architecture
 
 [Download Software Architecture Scheme](SoftwareArchitecture.pdf)
 
+
 Ports used by qaul.net
 ----------------------
+
+To be able to run the qaul.net application in user space non standart ports are used. 
+Thoses ports are then forwarded for the captive portal to the well-known standard ports.
+
 These ports need to be available within the qaul.net .
 
 * 698 UDP: olsrd messages
