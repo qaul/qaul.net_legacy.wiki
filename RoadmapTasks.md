@@ -8,35 +8,37 @@ Open Tasks
 
 Important tasks that are difficult to solve.
 
-* Linux: Configuration of the network manager via DBus (couldn't figure out how to set 
-  the ad hoc mode)
 * iOS: Configure wifi (switch wifi on, select network, set ad hoc mode)
+* Android: load adhoc enabled driver kernel-module on as many devices as possible.
 
 
 ### Bugs
 
-* Windows 7: does not change to chat screen after installation
-* OSX: Sound
 
 
 ### Tasks
 
 * Ad hoc on Android working [mathjud]
-* iOS version
+* Better iOS version
 * Code review for stability and security
-* GUI, qaullib & device specific : Configurable selection of the wifi interface to use
-  (Windows 7, OSX, Linux)
 * file sharing: smaller chunk size
 * file sharing: validation of the file hash
 * GUI: user control of the downloaded installers (they shall be deletable and reviewed 
   towards their file hash and version) 
-* Reserve 5 web browser threads
 
 
 ### New Features
 
-* Bridging the network over the web: 
-  Create the possibility to link several local networks via  (this is a standard olsrd feature)
+* Trusted users
+  Discussion, about how a known friend can be signed (share a private / public key?) in 
+  qaul.
+* Message queues:
+  Private messages shall be sent via libqaul and not directly from the browser. The 
+  messages shall be queued if a user is not reachable, and sent again when he is 
+  reachable.
+  The user should see in the user discovery how many unread private messages he has from
+  which user.
+* Make mulitcast broadcasts possible.
 * qaul.net ring tone, new message information sound: 
   Play a ring tone when someone calls.
 * qaul.net configurable information system
@@ -48,15 +50,6 @@ Important tasks that are difficult to solve.
   in qaul.net and automatically install after download. They shall be invoked in the web server.
   The Idea is to have a special zip file (lets say .qap for qaul app) that contains web 
   content (HTML, CSS, JS, images etc.) that can be executed in a web server.
-* Message queues:
-  Private messages shall be sent via libqaul and not directly from the browser. The 
-  messages shall be queued if a user is not reachable, and sent again when he is 
-  reachable.
-  The user should see in the user discovery how many unread private messages he has from
-  which user.
-* Trusted users
-  Discussion, about how a known friend can be signed (share a private / public key?) in 
-  qaul.
 * User icons
   Every user can choose a user icon. Those icons will be downloaded via file sharing.
 
@@ -64,23 +57,57 @@ Important tasks that are difficult to solve.
 Roadmap
 -------
 
-Beta 2 (proposition)
+Roughly every half a year there is a new qaul version published.
+The roadmap is a projection and wishlist into the future. With the
+functionality we plan to implement.
+The implementation is started in a git dev_* branch.
 
-* all known bugs fixed
-* successful ad hoc configuration in android
 
+Beta 4 [upcoming]
+* web client: for users who do not have installed qaul.net on their device
+  with limited functionality.
+* First openWRT platform version
+* File sharing auto download feature
+* upgraded to mongoose 
+* upgraded to olsrd 0.6.6
+* upgraded to pjsip 2.3
+* upgraded to sqlite 3.8.6
+* many bug fixes
 
-Beta 3
-
-* Full platform: iOS working
-* Configurable selection of the wifi device to use
+Beta 5
+* Wifi Meshnet community templates to allow easy configuration for many free community wireless meshnets.
+* One-Click Internet sharing.
 
 
 ...
 
 
 Version 1.0 
-
 * full feature
 * full platform
 * successfully tested with all devices in several larger networks
+
+Version 2.0
+* trusted users
+* user groups
+
+
+Changelog
+---------
+
+Beta 1
+* First public release of qaul.net
+
+Beta 2
+* First public alpha iOS version
+* First raspberry pi version
+* OSX: new authentication system
+* Many bug fixes
+
+Beta 3
+* First server version
+* Selectable network interface
+* Display of qaul.net network
+* Fixed annoying first-startup Windows bug
+* updated to pjsip 2.2.1
+* many bug fixes
