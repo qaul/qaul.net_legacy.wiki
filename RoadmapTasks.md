@@ -68,7 +68,7 @@ Beta 4 [upcoming]
   with limited functionality.
 * First openWRT platform version
 * File sharing auto download feature
-* upgraded to mongoose 
+* upgraded to mongoose 5.4
 * upgraded to olsrd 0.6.6
 * upgraded to pjsip 2.3
 * upgraded to sqlite 3.8.6
