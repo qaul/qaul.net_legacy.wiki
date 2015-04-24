@@ -60,54 +60,54 @@ Roadmap
 Roughly every half a year there is a new qaul version published.
 The roadmap is a projection and wishlist into the future. With the
 functionality we plan to implement.
-The implementation is started in a git dev_* branch.
+The implementation is started in a git dev_- [ ] branch.
 
 
 Beta 4 [upcoming]
-* web client: for users who do not have installed qaul.net on their device
+- [ ] web client: for users who do not have installed qaul.net on their device
   with limited functionality.
-* First openWRT platform version
-* File sharing auto download feature
-* upgraded to mongoose 5.4
-* upgraded to olsrd 0.6.6
-* upgraded to pjsip 2.3
-* upgraded to sqlite 3.8.6
-* many bug fixes
+- [ ] First openWRT platform version
+- [ ] File sharing auto download feature
+- [ ] upgraded to mongoose 5.4
+- [ ] upgraded to olsrd 0.6.6
+- [ ] upgraded to pjsip 2.3
+- [ ] upgraded to sqlite 3.8.6
+- [ ] many bug fixes
 
 Beta 5
-* Wifi Meshnet community templates to allow easy configuration for many free community wireless meshnets.
-* One-Click Internet sharing.
+- [ ] Wifi Meshnet community templates to allow easy configuration for many free community wireless meshnets.
+- [ ] One-Click Internet sharing.
 
 
 ...
 
 
 Version 1.0 
-* full feature
-* full platform
-* successfully tested with all devices in several larger networks
+- [ ] full feature
+- [ ] full platform
+- [ ] successfully tested with all devices in several larger networks
 
 Version 2.0
-* trusted users
-* user groups
+- [ ] trusted users
+- [ ] user groups
 
 
 Changelog
 ---------
 
 Beta 1
-* First public release of qaul.net
+- [ ] First public release of qaul.net
 
 Beta 2
-* First public alpha iOS version
-* First raspberry pi version
-* OSX: new authentication system
-* Many bug fixes
+- [ ] First public alpha iOS version
+- [ ] First raspberry pi version
+- [ ] OSX: new authentication system
+- [ ] Many bug fixes
 
 Beta 3
-* First server version
-* Selectable network interface
-* Display of qaul.net network
-* Fixed annoying first-startup Windows bug
-* updated to pjsip 2.2.1
-* many bug fixes
+- [ ] First server version
+- [ ] Selectable network interface
+- [ ] Display of qaul.net network
+- [ ] Fixed annoying first-startup Windows bug
+- [ ] updated to pjsip 2.2.1
+- [ ] many bug fixes
