@@ -66,7 +66,7 @@ The implementation is started in a git dev_- [ ] branch.
 Beta 4 [upcoming]
 - [ ] web client: for users who do not have installed qaul.net on their device
   with limited functionality.
-- [ ] First openWRT platform version
+- [ ] First OpenWRT platform version
 - [ ] File sharing auto download feature
 - [ ] upgraded to mongoose 5.4
 - [ ] upgraded to olsrd 0.6.6
