@@ -14,7 +14,7 @@ Important tasks that are difficult to solve.
 
 ### Bugs
 
-
+As of now there are no known bugs in Qaul.net .
 
 ### Tasks
 
