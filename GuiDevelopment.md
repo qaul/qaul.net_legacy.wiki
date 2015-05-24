@@ -16,4 +16,4 @@ into the same directory.
     cp www /PathToYourLocalWebDirectory
     cp testing/www_GUI-test_static /PathToYourLocalWebDirectory
 
-Now invoke the page jqm_qaul.html in your web browser. 
+Now invoke the page `jqm_qaul.html` in your web browser. 
