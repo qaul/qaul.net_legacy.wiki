@@ -1,7 +1,7 @@
 Gui Development
 ===============
 
-The qaul.net GUI is a HTML GUI, that runs in a Webview. The GUI uses the 
+The qaul.net GUI is a HTML GUI, that runs in a `WebView`. The GUI uses the 
 [jQuery Mobile](http://jquerymobile.com/) framework. 
 
 All GUI files are located in the directory 
